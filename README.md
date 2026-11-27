@@ -1,37 +1,38 @@
 # OpenFractionPhotonics
 
-An open-source computing architecture designed to bypass Boolean algebra, eliminate rounding precision errors using exact fractions, and achieve absolute electromagnetic immunity through light-frequency domain processing.
+An open-source computing architecture designed to bypass Boolean algebra, eliminate rounding precision errors using exact fractions, and achieve electromagnetic immunity through light-frequency domain processing.
 
 ## 🌟 The Vision
 
-Modern computing is bottle-necked by constraints inherited from the mid-20th century. By forcing all mathematics into binary (1 and 0) configurations governed by Boolean logic gates, we introduce severe inefficiencies, floating-point rounding errors, and a complete vulnerability to Electromagnetic Interference (EMI). 
+Modern computing is bottle-necked by constraints inherited from the mid-20th century. By forcing all mathematics into binary (1 and 0) configurations governed by Boolean logic gates, we introduce switching overhead, floating-point rounding drift, and sensitivity to Electromagnetic Interference (EMI).
 
-Inspired by early microprocessors like the Z80, this project completely discards the digital electronic playbook. Instead, it introduces a **Non-Von Neumann, Non-Boolean Photonic Architecture** that calculates exact mathematics using the natural physics of light waves.
+Inspired by early microprocessors like the Z80, this project explores a **Non-Von Neumann, Non-Boolean Photonic Architecture** that models mathematical operations using optical wave physics and exact fractions.
 
-This project is dedicated entirely to the public domain. It is protected by strong copyleft open-hardware provisions to ensure no corporate entity can monopolize or restrict these principles for exclusive financial gain.
+Published openly to establish prior art and encourage collaborative research, this project uses strong reciprocal open-hardware terms (`CERN-OHL-S-2.0`) so derived hardware designs and modifications remain openly shareable.
 
 ---
 
 ## 🛠️ The Four Pillars of the Architecture
 
 ### I. Beyond Boolean Algebra
-Traditional microprocessors require massive arrays of electronic transistors (AND/OR gates) and clock cycles to process numbers. **OpenFractionPhotonics** uses **Frequency-Domain Analog Wave Physics**. Numbers are mapped directly to specific light wavelengths (frequencies) and intensities. Calculations occur instantaneously as light waves physically interact inside optical channels, bypassing traditional logic gate switches entirely.
+Traditional microprocessors require massive arrays of electronic transistors (AND/OR gates) and clock cycles to process numbers. **OpenFractionPhotonics** explores **Frequency-Domain Analog Wave Physics**, mapping values to light wavelengths (frequencies) and intensities so interactions occur through physical wave propagation rather than binary logic gate switching.
 
 ### II. Exact Rational Precision (No Decimals)
-To eliminate the notorious precision and rounding errors found in standard floating-point electronic registers (e.g., `0.1 + 0.2 = 0.30000000000000004`), this processor computes exclusively in **Pure Fractions** ($\frac{\text{Numerator}}{\text{Denominator}}$). 
-* The Numerator and Denominator coexist in the same optical pathway as independent light signals.
-* Fraction simplification (reducing terms) is handled geometrically via micro-ring resonators or etched optical grids. The physics of the pathway forces the waves to self-reduce to their lowest terms at the speed of light.
+To avoid the rounding errors found in standard binary floating-point arithmetic (e.g., `0.1 + 0.2 = 0.30000000000000004`), this architecture models values as **Pure Fractions** ($\frac{\text{Numerator}}{\text{Denominator}}$):
+- Numerator and denominator channels are represented as distinct optical signals.
+- Fraction reduction is conceptualized using resonant optical structures/grids designed to filter or select reduced ratios without decimal truncation.
 
 ### III. Electromagnetic Immunity (EMF Free)
-Unlike electrons moving through copper, uncharged photons moving through glass or silicon waveguides are entirely unaffected by strong magnetic fields, high voltage, or cosmic radiation. This allows these computing blocks to operate without heavy physical shielding in extreme environments:
-* Space exploration and satellite avionics.
-* Medical diagnostic rooms (e.g., directly inside MRI fields).
-* Critical defense and high-voltage industrial grids.
+Unlike electrons moving through copper traces, uncharged photons moving through dielectric waveguides (such as glass or silicon nitride) do not interact directly with external magnetic or electric fields in the same way electrons do. This makes optical approaches attractive to study for environments with heavy EMI:
+- Space exploration and satellite avionics.
+- Medical diagnostic rooms (e.g., near MRI equipment).
+- Critical defense and high-voltage industrial grids.
 
-### IV. Immune to Corporate Capture
-This architecture is published openly to establish immediate **Prior Art**. It is explicitly licensed under the reciprocal CERN Open Hardware License (CERN-OHL-S). Any corporate body may manufacture or build upon these designs, but they are legally mandated to share all modifications openly with the world.
+### IV. Open Hardware & Prior Art
+This architecture is published openly to establish **Prior Art** under the **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (`CERN-OHL-S-2.0`)**. Parties may study, build upon, and manufacture designs under the license terms, while sharing covered modifications and complete design sources under the same reciprocal terms.
 
 ---
+
 ## 📐 Conceptual System Diagram
 
 ```text
@@ -47,7 +48,7 @@ This architecture is published openly to establish immediate **Prior Art**. It i
                           ▼ (Waveguides)
     ┌──────────────────────────────────────────────┐
     │ 2. NONLINEAR PHOTONIC CORE                   │
-    │    Performs instant calculations via         │
+    │    Performs calculations via                 │
     │    wavelength mixing and wave interactions.  │
     └─────────────────────┬────────────────────────┘
                           │
@@ -55,17 +56,16 @@ This architecture is published openly to establish immediate **Prior Art**. It i
     ┌──────────────────────────────────────────────┐
     │ 3. GEOMETRIC REDUCER (Self-Simplification)   │
     │    Resonator loops force waves to filter     │
-    │    themselves down to the lowest common      │
-    │    fractional term at the speed of light.    │
+    │    themselves down to a reduced fractional   │
+    │    state.                                    │
     └─────────────────────┬────────────────────────┘
                           │
-                          ▼ (Exact Fractional Output)
+                          ▼ (Fractional Output)
     ┌──────────────────────────────────────────────┐
     │ 4. RECEIVER MATRIX                           │
     │    Photodiode sensors map light back into    │
-    │    exact data structures for display.        │
+    │    data structures for readout.              │
     └──────────────────────────────────────────────┘
-```
 ## 🤝 How to Contribute
 
 This project is in its structural infancy and welcomes architects, physicists, open-source chip designers, and hobbyists alike. We are actively seeking contributions in the following domains:
@@ -89,6 +89,10 @@ $$\frac{1}{2} \times \frac{2}{3} = \frac{2}{6} \rightarrow \text{Self-Reduces to
    * Denominator Intensity = 6
 
 3. **Geometric Reduction Phase:** The unsimplified signals are routed into a micro-ring resonator matrix calibrated to fractional divisions. Because the ratio of $2:6$ shares a common divisor, the wave peaks structurally interfere with the physical perimeter of the loop. The unreduced properties cancel out, forcing only the maximally resonated, simplest structural state to emerge:
+
+## License
+
+Licensed under **CERN-OHL-S-2.0**. See [LICENSE.txt](LICENSE.txt) for the full license text.
    * Final Output: Numerator Intensity = 1, Denominator Intensity = 3.
 
 The operation completes at the speed of light, producing a perfectly exact fraction with zero floating-point approximation drift.
