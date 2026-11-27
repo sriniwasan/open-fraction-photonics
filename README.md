@@ -66,6 +66,7 @@ This architecture is published openly to establish **Prior Art** under the **CER
     │    Photodiode sensors map light back into    │
     │    data structures for readout.              │
     └──────────────────────────────────────────────┘
+```
 ## 🤝 How to Contribute
 
 This project is in its structural infancy and welcomes architects, physicists, open-source chip designers, and hobbyists alike. We are actively seeking contributions in the following domains:
@@ -85,14 +86,15 @@ $$\frac{1}{2} \times \frac{2}{3} = \frac{2}{6} \rightarrow \text{Self-Reduces to
    * Fraction 2 ($\frac{2}{3}$): Numerator $N_2$ fires at Wavelength $\lambda_A$ (Intensity = 2). Denominator $D_2$ fires at Wavelength $\lambda_B$ (Intensity = 3).
 
 2. **Calculation Phase (The Core):** The signals travel down parallel optical tracks. Because multiplication of fractions is simply $(N_1 \times N_2) / (D_1 \times D_2)$, the paths channel the $N$ waves into one optical mixing crystal and the $D$ waves into another. The natural physics of the crystal structure combines the intensities instantly without clock cycles, yielding an intermediate unsimplified output state of:
-   * Numerator Intensity = 2
+   * Numerator Intensity   = 2
    * Denominator Intensity = 6
 
 3. **Geometric Reduction Phase:** The unsimplified signals are routed into a micro-ring resonator matrix calibrated to fractional divisions. Because the ratio of $2:6$ shares a common divisor, the wave peaks structurally interfere with the physical perimeter of the loop. The unreduced properties cancel out, forcing only the maximally resonated, simplest structural state to emerge:
+  * Final Output: Numerator Intensity = 1, Denominator Intensity = 3.
+The operation completes at the speed of light, producing a perfectly exact fraction with zero floating-point approximation drift.
 
 ## License
 
 Licensed under **CERN-OHL-S-2.0**. See [LICENSE.txt](LICENSE.txt) for the full license text.
-   * Final Output: Numerator Intensity = 1, Denominator Intensity = 3.
+ 
 
-The operation completes at the speed of light, producing a perfectly exact fraction with zero floating-point approximation drift.
