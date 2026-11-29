@@ -27,10 +27,10 @@ Every WISA assembly instruction corresponds to a physical optical interaction in
 
 | Opcode | Syntax | Optical Physics Action | Mathematical Equivalent |
 | :--- | :--- | :--- | :--- |
-| **`INJ`** | `INJ W1, Nr, Dr` | **Inject:** Fires calibrated lasers into channel `W1` with Numerator `Nr` and Denominator `Dr`. | `W1` = \(\frac{Nr}{Dr}\) |
-| **`INJR`** | `INJR W1, A, B, C` | **Inject Root Box:** Loads a Universal Fraction Box into `W1` across rational and \(\sqrt{2}\) tracks. | `W1` = \(\frac{A + B\sqrt{2}}{C}\) |
+| **`INJ`** | `INJ W1, Nr, Dr` | **Inject:** Fires calibrated lasers into channel `W1` with Numerator `Nr` and Denominator `Dr`. | `W1` = $\frac{Nr}{Dr}$ |
+| **`INJR`** | `INJR W1, A, B, C` | **Inject Root Box:** Loads a Universal Fraction Box into `W1` across rational and \(\sqrt{2}\) tracks. | `W1` = $\frac{A + B\sqrt{2}}{C}$ |
 | **`MOV`** | `MOV W2, W1` | **Optical Switch:** Routes the wave state from channel `W1` into channel `W2` via directional coupler. | `W2` = `W1` |
-| **`INV`** | `INV W1` | **Track Swap:** Physically crosses the Numerator and Denominator waveguide tracks. | `W1` = \(\frac{1}{W1}\) |
+| **`INV`** | `INV W1` | **Track Swap:** Physically crosses the Numerator and Denominator waveguide tracks. | `W1` = $\frac{1}{W1}$ |
 
 ### B. Wave Arithmetic & Mixing
 
@@ -44,9 +44,9 @@ Every WISA assembly instruction corresponds to a physical optical interaction in
 
 | Opcode | Syntax | Optical Physics Action | Mathematical Equivalent |
 | :--- | :--- | :--- | :--- |
-| **`RED`** | `RED W1` | **Geometric Reduce:** Passes `W1` through micro-ring resonators to cancel common harmonic divisors. | Simplify \(\frac{Nr}{Dr}\) via GCD |
+| **`RED`** | `RED W1` | **Geometric Reduce:** Passes `W1` through micro-ring resonators to cancel common harmonic divisors. | Simplify $\frac{Nr}{Dr}$ via GCD |
 | **`STEP`** | `STEP HARM` | **Pell Beat Step:** Advances the irrational reference oscillator by one 1-cycle phase slip. | `3/2` → `7/5` → `17/12` |
-| **`COL`** | `COL W1` | **Harmonic Collapse:** Mixes symbolic root channels (`B√2`) with `HARM` into a single `Nr/Dr` wave. | `(A, B, C)` \(\rightarrow \frac{Nr}{Dr}\) |
+| **`COL`** | `COL W1` | **Harmonic Collapse:** Mixes symbolic root channels (`B√2`) with `HARM` into a single `Nr/Dr` wave. | `(A, B, C)` $\rightarrow \frac{Nr}{Dr}$ |
 
 ### D. Control Flow (Non-Boolean Branching)
 Instead of checking binary `ZERO` or `CARRY` flags, WISA branches based on **physical wave resonance**.
@@ -62,7 +62,7 @@ Instead of checking binary `ZERO` or `CARRY` flags, WISA branches based on **phy
 
 ## 3. Sample WISA Assembly Program (`.wisa`)
 
-Below is a complete program calculating \(\left(\frac{1 + \sqrt{2}}{2}\right) \times \sqrt{2}\) with zero floating-point decimals:
+Below is a complete program calculating $\left(\frac{1 + \sqrt{2}}{2}\right) \times \sqrt{2}$ with zero floating-point decimals:
 
 ```text
 ; Program: Exact Irrational Wave Multiplication
