@@ -62,6 +62,7 @@ Instead of checking binary `ZERO` or `CARRY` flags, WISA branches based on **phy
 
 ## 3. Sample WISA Assembly Program (`.wisa`)
 
+### Example A: Exact Irrational Wave Multiplication
 Below is a complete program calculating $\left(\frac{1 + \sqrt{2}}{2}\right) \times \sqrt{2}$ with zero floating-point decimals:
 
 ```text
@@ -78,7 +79,22 @@ RED  ACC             ; Final resonator reduction -> 239/140
 READ OUT, ACC        ; Output exact Numerator=239, Denominator=140 to sensor matrix
 HALT                 ; End execution
 ```
+### Example B: Exact Rational Trigonometry (`ROT`)
+Below is a program rotating a unit wave `(W1 = 1/1, W2 = 0/1)` by rational slope `t = 1/2` (which corresponds to `cos(θ) = 3/5` and `sin(θ) = 4/5`):
 
+```text
+; Program: Exact Rational Wave Rotation (3-4-5 Triangle)
+; Uses slope t = 1/2 -> cos(θ) = 3/5, sin(θ) = 4/5
+
+INJ  W1, 1, 1        ; Load Cosine (X) wave channel = 1/1
+INJ  W2, 0, 1        ; Load Sine (Y) wave channel = 0/1
+ROT  W1, W2, 1, 2    ; Rotate (W1, W2) via Mach-Zehnder Interferometer with slope t = 1/2
+RED  W1              ; Reduce Cosine channel -> W1 = 3/5
+RED  W2              ; Reduce Sine channel   -> W2 = 4/5
+READ OUT, W1         ; Output exact Cosine = 3/5
+READ OUT, W2         ; Output exact Sine   = 4/5
+HALT                 ; End execution
+```
 ---
 
 ## 4. Open Contributor Tasks for WISA
