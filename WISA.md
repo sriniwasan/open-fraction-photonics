@@ -39,7 +39,7 @@ Every WISA assembly instruction corresponds to a physical optical interaction in
 | **`MIX`** | `MIX W1, W2` | **Nonlinear Mix:** Channels `W1` and `W2` through a nonlinear crystal to multiply wave intensities. | `ACC` = `W1` × `W2` |
 | **`SUP`** | `SUP W1, W2` | **Superpose:** Equalizes denominator tracks and interferes numerator waves constructively. | `ACC` = `W1` + `W2` |
 | **`SUB`** | `SUB W1, W2` | **Phase-Invert Superpose:** Shifts `W2` phase by \(\pi\) radians (180°) and interferes with `W1`. | `ACC` = `W1` − `W2` |
-
+|  **`ROT`** | `ROT W1, W2, Nr, Dr` | **Phase Rotate (MZI):** Splits `W1` (Cosine/Real) and `W2` (Sine/Imaginary) through a Mach-Zehnder Interferometer calibrated to rational slope t = Nr / Dr. | `cos(θ)` = `(Dr² − Nr²)` / `(Dr² + Nr²)`, `sin(θ)` = `(2·Nr·Dr)` / `(Dr² + Nr²)` |
 ### C. Geometric Reduction & Irrational Collapse
 
 | Opcode | Syntax | Optical Physics Action | Mathematical Equivalent |
