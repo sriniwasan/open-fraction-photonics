@@ -93,6 +93,10 @@ $$\frac{1}{2} \times \frac{2}{3} = \frac{2}{6} \rightarrow \text{Self-Reduces to
   * Final Output: Numerator Intensity = 1, Denominator Intensity = 3.
 The operation completes at the speed of light, producing a perfectly exact fraction with zero floating-point approximation drift.
 
+## Documentation & Tutorials
+
+Explore the guides, tutorials, and experiments in [the documentation index](docs/README.md).
+
 ## License
 
 Licensed under **CERN-OHL-S-2.0**. See [LICENSE.txt](LICENSE.txt) for the full license text.
