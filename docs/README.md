@@ -6,7 +6,15 @@ Index of architecture notes, beginner tutorials, and experiments for **OpenFract
 - [Concepts & Motivation: From Two-State Logic to Photonic Fractions](01-concepts-and-motivation.md) — Wave properties vs. binary logic, exact fractions, and the four-stage optical model.
 
 ## Tutorials
-- *Coming soon* — Hands-on simulations and step-by-step walkthroughs.
+— Hands-on simulations and step-by-step walkthroughs.
+- Get started with the WISA Virtual Machine and your first exact rational arithmetic script:
 
+- **Reference VM:** [`docs/tutorial/wisa_vm.py`](docs/tutorial/wisa_vm.py)
+- **Example 01 (Exact Rational Math):** [`docs/tutorial/01-exact-rational-math.wisa`](docs/tutorial/01-exact-rational-math.wisa)
+
+Run the example from your repository root:
+```bash
+python docs/tutorial/wisa_vm.py docs/tutorial/01-exact-rational-math.wisa
+```
 ## Experiments
 - *Coming soon* — Simulation scripts, resonator models, and layout studies.
