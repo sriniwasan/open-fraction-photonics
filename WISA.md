@@ -48,12 +48,13 @@ Every WISA assembly instruction corresponds to a physical optical interaction in
 | **`STEP`** | `STEP HARM` | **Pell Beat Step:** Advances the irrational reference oscillator by one 1-cycle phase slip. | `3/2` → `7/5` → `17/12` |
 | **`COL`** | `COL W1` | **Harmonic Collapse:** Mixes symbolic root channels (`B√2`) with `HARM` into a single `Nr/Dr` wave. | `(A, B, C)` $\rightarrow \frac{Nr}{Dr}$ |
 
-### D. Control Flow (Non-Boolean Branching)
+### D. Control Flow (Branching & Control Flow)
 Instead of checking binary `ZERO` or `CARRY` flags, WISA branches based on **physical wave resonance**.
 
 | Opcode | Syntax | Optical Trigger Condition |
 | :--- | :--- | :--- |
-| **`JRES`** | `JRES label` | **Jump on Resonance:** Branches if `Nr` and `Dr` lock into a pure standing wave (`Dr == 1`). |
+| **`JRES`** | `JRES label` | **Jump on Resonance:** Branches if ACC reduces to a rational wave (B == 0) with unit denominator (Dr == 1). |
+| **`JMP`**  | `JMP  label`  | **Unconditional Jump:** Directs execution unconditionally to label without evaluating a wave condition. |
 | **`JSLIP`** | `JSLIP label` | **Jump on Phase Slip:** Branches if waves miss resonance by a 1-cycle beat (used for iterative refinement). |
 | **`READ`** | `READ OUT, W1` | **Photodiode Capture:** Measures final wave intensities on the output sensor matrix. |
 | **`HALT`** | `HALT` | **Extinguish:** Shuts down laser injectors and clears active waveguide loops. |
