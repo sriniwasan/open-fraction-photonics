@@ -99,6 +99,6 @@ HALT                 ; End execution
 ---
 
 ## 4. Open Contributor Tasks for WISA
-* **Beginner Track (Software Emulator):** Build a Python interpreter (`wisa_vm.py`) that reads `.wisa` text files line-by-line and executes them using the `FractionBox` engine from `/tutorials`.
+- **Beginner Track (Software Emulator):** Use the Python interpreter (`wisa_vm.py`) that reads `.wisa` text files line-by-line and executes them using the Python WISA virtual machine from `docs/tutorial`.
 * **Advanced Track (Optical Hardware Mapping):** Model the `RED` (Geometric Reduce) and `INV` (Waveguide Track Swap) opcodes as physical silicon nitride layouts in **KLayout**.
-*
+
