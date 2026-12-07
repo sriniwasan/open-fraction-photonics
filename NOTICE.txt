@@ -1,0 +1,17 @@
+OpenFractionPhotonics
+Copyright (c) 2026 sriniwasan
+
+Original Source Location: https://github.com/sriniwasan/open-fraction-photonics
+
+This hardware architecture and its associated design sources are licensed under the 
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0).
+
+ATTRIBUTION & DERIVATIVE NOTICE REQUIREMENTS:
+In accordance with Sections 3 and 4 of CERN-OHL-S-2.0, anyone who copies, modifies, 
+distributes, or manufactures products based on these design sources must:
+1. Retain this copyright and Original Source Location notice intact in all copies and derivatives.
+2. Clearly state any modifications made to the original design and the date of those changes.
+3. Display the Original Source Location (https://github.com/sriniwasan/open-fraction-photonics) 
+   and the location of their modified sources on any manufactured physical product, its packaging, 
+   or its accompanying documentation.
+4. License all modified and derivative hardware designs under CERN-OHL-S-2.0.
