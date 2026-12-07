@@ -1,3 +1,7 @@
+> *OpenFractionPhotonics — Exact Rational (Fraction-Based) Photonic Computing Architecture*  
+> *Copyright (c) 2026 sriniwasan* | *Original Source:* https://github.com/sriniwasan/open-fraction-photonics
+> *License:* CERN-OHL-S-2.0 — Retain this copyright, source URL, and modification history in all forks, derivatives, and implementations
+
 # WISA: Wave Instruction Set Architecture (v0.1 Draft)
 
 **WISA** (Wave Instruction Set Architecture) is the low-level assembly language and hardware command specification for **OpenFractionPhotonics**. 
