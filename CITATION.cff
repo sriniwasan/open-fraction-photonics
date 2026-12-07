@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use, fork, or build upon OpenFractionPhotonics, please cite it using the metadata below."
+title: "OpenFractionPhotonics: Non-Boolean, EMF-Immune Photonic Computing Architecture Using Exact Rational Fractions"
+version: 0.1.0-prior-art
+date-released: 2026-12-07
+url: "https://github.com/sriniwasan/open-fraction-photonics"
+doi: "10.5281/zenodo.24922289" 
+license: CERN-OHL-S-2.0
+authors:
+  - alias: "sriniwasan"
+keywords:
+  - photonic computing
+  - non-Boolean architecture
+  - exact rational arithmetic
+  - optical wave processing
+  - open hardware
