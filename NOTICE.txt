@@ -2,7 +2,7 @@ OpenFractionPhotonics
 Copyright (c) 2026 sriniwasan
 
 Original Source Location: https://github.com/sriniwasan/open-fraction-photonics
-Permanent Prior Art Archive (Zenodo DOI): https://doi.org/10.5281/zenodo.XXXXXXX
+Permanent Prior Art Archive (Zenodo DOI): https://doi.org/10.5281/zenodo.24922289
 
 This hardware architecture and its associated design sources are licensed under the 
 CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0).
