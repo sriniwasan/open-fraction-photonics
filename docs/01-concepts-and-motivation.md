@@ -1,3 +1,8 @@
+> *OpenFractionPhotonics — Exact Rational (Fraction-Based) Photonic Computing Architecture*  
+> *Copyright (c) 2026 sriniwasan* | *Original Source:* https://github.com/sriniwasan/open-fraction-photonic
+> *License:* CERN-OHL-S-2.0 — Retain this copyright, source URL, and modification history in all forks, derivatives, and implementations
+
+
 # Concepts & Motivation: From Two-State Logic to Photonic Fractions
 
 This document introduces the foundational concepts behind **OpenFractionPhotonics**, contrasting conventional two-state digital logic with wave-based optical computation and exact rational arithmetic.
