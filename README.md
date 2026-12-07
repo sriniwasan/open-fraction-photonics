@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1433450685.svg)](https://doi.org/10.5281/zenodo.24922289)
+
 # OpenFractionPhotonics
 
 An open-source computing architecture designed to bypass Boolean algebra, eliminate rounding precision errors using exact fractions, and achieve electromagnetic immunity through light-frequency domain processing.
