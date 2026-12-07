@@ -1,3 +1,6 @@
+> *OpenFractionPhotonics — Exact Rational (Fraction-Based) Photonic Computing Architecture*  
+> *Copyright (c) 2026 sriniwasan* | *Original Source:* https://github.com/sriniwasan/open-fraction-photonic
+> *License:* CERN-OHL-S-2.0 — Retain this copyright, source URL, and modification history in all forks, derivatives, and implementations
 # OpenFractionPhotonics Documentation
 
 Index of architecture notes, beginner tutorials, and experiments for **OpenFractionPhotonics** (licensed under `CERN-OHL-S-2.0`).
