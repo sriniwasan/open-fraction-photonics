@@ -204,7 +204,14 @@ class WisaVM:
         if acc.b == 0 and acc.c == 1:
           pc = labels[label]
           continue
-
+          
+      elif opcode == "JMP":
+        label = parts[1]
+        if label not in labels:
+          raise ValueError(f"Undefined branch label: '{label}'")
+        pc = labels[label]
+        continue
+        
       elif opcode == "JSLIP":
         label = parts[1]
         if label not in labels:
